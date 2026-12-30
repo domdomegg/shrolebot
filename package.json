@@ -7,7 +7,7 @@
     "axios": "^1.22.0"
   },
   "devDependencies": {
-    "aws-dynamodb-local": "^0.0.14",
+    "aws-dynamodb-local": "^0.0.15",
     "js-yaml": "^4.3.2",
     "osls": "^3.76.1",
     "standard": "^17.0.0",
